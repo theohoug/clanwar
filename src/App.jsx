@@ -282,8 +282,10 @@ export default function App() {
           ))}
         </div>
 
-        <footer className="mt-32 text-center text-neutral-800 text-sm font-mono uppercase tracking-widest">
-          Crafted by Cleanlystudio &bull; 2026
+        <footer className="mt-32 text-center text-sm font-mono uppercase tracking-widest">
+          <span className="text-neutral-800">Crafted by </span>
+          <a href="https://cleanlystudio.pro/" target="_blank" rel="noopener noreferrer" className="text-neutral-600 hover:text-white transition-colors duration-300">Cleanlystudio</a>
+          <span className="text-neutral-800"> &bull; 2026</span>
         </footer>
       </div>
 
