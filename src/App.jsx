@@ -18,12 +18,12 @@ const teamsData = [
   { name: "Oggh", points: 18, matches: 2, members: ["OGGHWASHED", "naktastycroustyy", "Oxiozzz", "haribc", "karxmel", "Yami2027", "0__f", "hunterarthur2013", "iScortz_", "xLgm", "Mzthys"] },
   { name: "Eventually", points: 17, matches: 2, members: ["Baackk", "banzi07", "Sxkurajima", "Moutxrdos", "Azerdium", "maskapa", "gimages", "loukman", "Baston", "SoyzV2", "86nab"] },
   { name: "France de Vichy", points: 13, matches: 2, members: ["neyzehh", "GonFreec", "docteurcharly", "Zollowvlk", "Nathook", "bardellapvp08", "FrozenVVS", "DEXYO", "CHEATmaxxx", "daislylhc", "Turkas", "Deffensive", "Wiesey", "veyrode"] },
-  { name: "Azuria", points: 13, matches: 3, members: ["ZeYkow", "un_mex", "noxuuzou_", "_Nexyt87", "Comezanzibar", "KryosW", "wekyuzura", "agentad", "Frxch", "Miilaan"] },
+  { name: "Azuria", points: 13, matches: 3, members: ["ZeYkow", "un_mex", "noxuuzou_", "_Nexyt87", "Comezanzibar", "KryosW", "wekyuzura", "agentad", "Frxch", "Miilaan", "Ayxnooo", "1Kenzooo", "_Olaff", "_Luzzofy"] },
   { name: "RoyalFlush", points: 11, matches: 2, members: ["BogenTV", "Maikizwergihq", "Maikiim", "X_sus", "Kyuden_", "Latzerus", "Hotkeygod", "Rodspm", "myuo", "ajstyls", "Tschougl", "Reii", "qVarious", "SmOkeyinsallah", "BOgeninsallah"] },
   { name: "Blatt", points: 11, matches: 2, members: ["UHCWorld", "Opatate", "77Yanis", "yoounsito", "WshUzzzi", "Flashezd", "DB41", "_sixela", "Cookixgoat", "By7h00m4s", "WshElias", "Ipsyse", "FRXCHE2025"] },
-  { name: "Dwc", points: 10, matches: 3, members: ["loputislavikeu", "SamXDDDDD", "BestWWDucky", "Jircraftplaystv", "Diegzcrpl", "ColorfulDrugs", "naosin", "davidkli", "RealFrosters", "InschOhneHose", "catisbetter", "Pavel67522", "PurdnezZz"] },
+  { name: "Dwc", points: 19, matches: 4, members: ["loputislavikeu", "SamXDDDDD", "BestWWDucky", "Jircraftplaystv", "Diegzcrpl", "ColorfulDrugs", "naosin", "davidkli", "RealFrosters", "InschOhneHose", "catisbetter", "Pavel67522", "PurdnezZz"] },
   { name: "Capone", points: 10, matches: 2, members: ["EDERMILITA0", "0bx", "Aurity", "Vinc_6", "npepe", "SoupyyyDE", "elias7capone", "TiwP", "SminoPro3500", "sholny", "krild", "Tayomo", "inschhd"] },
-  { name: "Wolf", points: 9, matches: 2, members: ["Luxemburger", "Javix01", "Liiinex", "bluwish", "402", "PrayToCyrinox", "xBeastPlayzZz", "LujkYyYyYyYyYyYy", "wayxolkujow", "InschOhneHose", "elias7capone"] },
+  { name: "Wolf", points: 10, matches: 3, members: ["Luxemburger", "Javix01", "Liiinex", "bluwish", "402", "PrayToCyrinox", "xBeastPlayzZz", "LujkYyYyYyYyYyYy", "wayxolkujow", "InschOhneHose", "elias7capone"] },
   { name: "Ahlazlar", points: 1, matches: 2, members: ["vhuzi", "kaurend", "asaprxcky", "morneth", "aneksu", "mochyra", "swornyravend"] },
 ];
 
@@ -282,10 +282,13 @@ export default function App() {
           ))}
         </div>
 
-        <footer className="mt-32 text-center text-sm font-mono uppercase tracking-widest">
-          <span className="text-neutral-800">Crafted by </span>
-          <a href="https://cleanlystudio.pro/" target="_blank" rel="noopener noreferrer" className="text-neutral-600 hover:text-white transition-colors duration-300">Cleanlystudio</a>
-          <span className="text-neutral-800"> &bull; 2026</span>
+        <footer className="mt-32 text-center font-mono uppercase tracking-widest">
+          <div className="text-neutral-500 text-xs tracking-[0.3em] mb-6">3v3 Ranked Soon</div>
+          <div className="text-sm">
+            <span className="text-neutral-800">Crafted by </span>
+            <a href="https://cleanlystudio.pro/" target="_blank" rel="noopener noreferrer" className="text-neutral-600 hover:text-white transition-colors duration-300">Cleanlystudio</a>
+            <span className="text-neutral-800"> &bull; 2026</span>
+          </div>
         </footer>
       </div>
 
